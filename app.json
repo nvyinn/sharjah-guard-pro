@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "SharjahGuard Pro",
+    "slug": "sharjah-guard-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a0c10"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sharjahguard.pro",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SharjahGuard needs location to track your speed and detect road speed limits.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SharjahGuard needs location in the background for continuous navigation.",
+        "NSBluetoothAlwaysUsageDescription": "SharjahGuard uses Bluetooth to connect to your OBD-II adapter for fuel tracking.",
+        "NSSpeechRecognitionUsageDescription": "SharjahGuard uses voice recognition for hands-free navigation commands.",
+        "NSMicrophoneUsageDescription": "SharjahGuard needs microphone access for voice commands."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icon.png",
+        "backgroundColor": "#0a0c10"
+      },
+      "package": "com.sharjahguard.pro",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "WAKE_LOCK",
+        "FOREGROUND_SERVICE"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-sensors",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ]
+    ]
+  }
+}
